@@ -1,6 +1,6 @@
 cask "geniro" do
   version "1.413.4"
-  sha256 "7ec7a225713bc1a02a0acaffadafd6d6d9480e8c0bf95022bd93e4807f37331b"
+  sha256 "d5d7fb762d9c21fbca88ae73b628627c9508e4f4a05f5c017ac95764437a0b94"
 
   url "https://github.com/geniro-io/geniro-app/releases/download/v#{version}/Geniro-#{version}-arm64-mac.zip"
   name "Geniro"
